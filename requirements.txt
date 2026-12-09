@@ -1,0 +1,12 @@
+streamlit
+yfinance
+pandas
+numpy
+scikit-learn
+joblib
+pytest
+
+# Optional - only for the older LSTM app (stock_app.py):
+# matplotlib
+# keras
+# tensorflow
